@@ -12,7 +12,7 @@ driver = None
 def setup(request, browser, url):
     global driver
     if browser == "chrome":
-        driver = webdriver.Chrome(executable_path=ChromeDriverManager().install())
+        driver = webdriver.Chrome()
     elif browser == "firefox":
         driver = webdriver.Firefox(executable_path=GeckoDriverManager().install())
     elif browser == "edge":
@@ -59,4 +59,4 @@ def pytest_runtest_makereport(item):
         report.extra = extra
 
 def pytest_html_report_title(report):
-    report.title = "RCV Academy Automation Report"
+    report.title = "Ameet Automation Report"
